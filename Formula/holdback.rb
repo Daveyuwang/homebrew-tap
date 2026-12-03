@@ -1,25 +1,25 @@
 class Holdback < Formula
-  desc "Local reversible privacy proxy and hook layer for coding agents"
+  desc "Local privacy proxy and oversight workbench for coding agents"
   homepage "https://github.com/Daveyuwang/holdback"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/Daveyuwang/holdback/releases/download/v0.4.0/holdback-aarch64-apple-darwin.tar.gz"
-      sha256 "040912b1a47b349334c2bdcc1ef77e0e92be5e12c4db8e62de9a7e58497c444f"
+      url "https://github.com/Daveyuwang/holdback/releases/download/v0.5.0/holdback-aarch64-apple-darwin.tar.gz"
+      sha256 "93445f8a5214e80b27fd469a910b0c9e11a9f0c996acdd5a5ee0b8a1a648b118"
     else
-      url "https://github.com/Daveyuwang/holdback/releases/download/v0.4.0/holdback-x86_64-apple-darwin.tar.gz"
-      sha256 "b2797653baad37f34fdd271af710d487cc62c5a50703bfd75c51b4cb4a578e7e"
+      url "https://github.com/Daveyuwang/holdback/releases/download/v0.5.0/holdback-x86_64-apple-darwin.tar.gz"
+      sha256 "180f2b621c8a5d673e4c47d7972eff35ed49844894e8597a9fb6e13fad2b6dd6"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/Daveyuwang/holdback/releases/download/v0.4.0/holdback-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "a9084e0743d8899f71079d0ab05720c7fa6f453c559f19ee6713511fd82e7970"
+      url "https://github.com/Daveyuwang/holdback/releases/download/v0.5.0/holdback-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "d942bbdbbe9009df8dbdf9d1a779cd4d8f5296444978baa9b6c3f7d1467342d0"
     else
-      url "https://github.com/Daveyuwang/holdback/releases/download/v0.4.0/holdback-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "09eb8738443ddb0fe06a04133639572810166539b6f43fd59f38d5383507feb6"
+      url "https://github.com/Daveyuwang/holdback/releases/download/v0.5.0/holdback-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "3aa78da2dd7b4df137e10bc842541087bf3edd61cea3371e9da53ae62ec63b15"
     end
   end
 
@@ -29,10 +29,11 @@ class Holdback < Formula
 
   def caveats
     <<~EOS
-      Try the local detector (downloads the ~115 MB model on first run):
-        printf '%s\\n' '{"texts":["Email dev@example.com about port 5432."]}' | holdback spans /dev/stdin
+      Inspect your latest coding-agent session (no proxy required):
+        holdback watch
+        holdback audit
 
-      Configure installed coding-agent harnesses:
+      Configure outbound privacy for installed harnesses:
         holdback init
         holdback doctor
     EOS
