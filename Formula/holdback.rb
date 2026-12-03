@@ -1,7 +1,6 @@
 class Holdback < Formula
   desc "Local reversible privacy proxy and hook layer for coding agents"
   homepage "https://github.com/Daveyuwang/holdback"
-  version "0.4.0"
   license "Apache-2.0"
 
   on_macos do
