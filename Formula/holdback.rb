@@ -5,21 +5,21 @@ class Holdback < Formula
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/Daveyuwang/holdback/releases/download/v0.6.1/holdback-aarch64-apple-darwin.tar.gz"
-      sha256 "9caf306f33445190e11c962fab5cbba671b812e98e228b646aa1e96aaa26fcf1"
+      url "https://github.com/Daveyuwang/holdback/releases/download/v0.7.0/holdback-aarch64-apple-darwin.tar.gz"
+      sha256 "f363783012be98f899ba8302100571e5364bf3213d275d2e31672715553937a8"
     else
-      url "https://github.com/Daveyuwang/holdback/releases/download/v0.6.1/holdback-x86_64-apple-darwin.tar.gz"
-      sha256 "116f965313304c8d98260b5b9ffda0079d2dbfa102cd5dfdc9159fee1285b7ef"
+      url "https://github.com/Daveyuwang/holdback/releases/download/v0.7.0/holdback-x86_64-apple-darwin.tar.gz"
+      sha256 "31135820fa9d8ab6b89628bb60272d6171861a5031ccebb414bbdaef7bc62dd3"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/Daveyuwang/holdback/releases/download/v0.6.1/holdback-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "9bdbb0e939f8fb162d1c21277d91946a280290f6e150898a512fba2a5ebb328d"
+      url "https://github.com/Daveyuwang/holdback/releases/download/v0.7.0/holdback-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "aca508206f059f19dcb6e0ecec333a4ca3ae8d4ce477bd01d2dac24650a31d9b"
     else
-      url "https://github.com/Daveyuwang/holdback/releases/download/v0.6.1/holdback-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "b536bef53f03216ed722b5bed396d232e655c83dfda754750a8ab57c0183fee1"
+      url "https://github.com/Daveyuwang/holdback/releases/download/v0.7.0/holdback-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "18c72fce9a530d5584030a5924f153814e74e9a79b4da5f0e6f429a43624aac0"
     end
   end
 
