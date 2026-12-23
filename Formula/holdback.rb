@@ -1,25 +1,25 @@
 class Holdback < Formula
-  desc "Local privacy proxy and oversight workbench for coding agents"
+  desc "Shows what a coding agent left open and keeps private data on your computer"
   homepage "https://github.com/Daveyuwang/holdback"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/Daveyuwang/holdback/releases/download/v1.0.0/holdback-aarch64-apple-darwin.tar.gz"
-      sha256 "e996cbf2e1d8487cba190249c1c9d955378c96017714544bf262cd647ee0669a"
+      url "https://github.com/Daveyuwang/holdback/releases/download/v1.1.0/holdback-aarch64-apple-darwin.tar.gz"
+      sha256 "8ddf8b050a1a2406de939d4b590de7578dbd28b6e55c93b7712ed510247014f4"
     else
-      url "https://github.com/Daveyuwang/holdback/releases/download/v1.0.0/holdback-x86_64-apple-darwin.tar.gz"
-      sha256 "971326de7bfa6900098ea33d4f78d84905df4e93d4572d85896b0d1b3f5bc21b"
+      url "https://github.com/Daveyuwang/holdback/releases/download/v1.1.0/holdback-x86_64-apple-darwin.tar.gz"
+      sha256 "ae039ed5c2370aaa4de6d96f76435fa0e90d474cc6fb19911c818cee8d18a11c"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/Daveyuwang/holdback/releases/download/v1.0.0/holdback-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "a96520b596e61afbdc469b546c28c47785a2dba22ce90d6b3040935d4ece6071"
+      url "https://github.com/Daveyuwang/holdback/releases/download/v1.1.0/holdback-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "177ff12065388cf189cddb097236cac26b40f5c77b328a3204b51bb4591e730c"
     else
-      url "https://github.com/Daveyuwang/holdback/releases/download/v1.0.0/holdback-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "25eb0f7e327538574c5d9424144bb68684426eb9f4e0223fd00e0f74e635e50f"
+      url "https://github.com/Daveyuwang/holdback/releases/download/v1.1.0/holdback-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "8b7a0cf43fb45272b9e17b7d7ac431270754fec4e6cf241fe839d314632a1e02"
     end
   end
 
@@ -29,11 +29,13 @@ class Holdback < Formula
 
   def caveats
     <<~EOS
-      Inspect your latest coding-agent session (no proxy required):
-        holdback watch
-        holdback audit
+      Try it in a made-up project:
+        holdback demo
 
-      Configure outbound privacy for installed harnesses:
+      See what your agent left open, inside a repository:
+        holdback
+
+      Keep private data on this computer:
         holdback init
         holdback doctor
     EOS
