@@ -5,21 +5,21 @@ class Holdback < Formula
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/Daveyuwang/holdback/releases/download/v1.1.8/holdback-aarch64-apple-darwin.tar.gz"
-      sha256 "51c0e5b12f88626b357b48f14c958592040250e4c67eee89c97c08891a04db06"
+      url "https://github.com/Daveyuwang/holdback/releases/download/v1.1.9/holdback-aarch64-apple-darwin.tar.gz"
+      sha256 "7e4667e247ddfe0fd6ae5dc0f677ada42617df61f5a23ec5d0e80bd773eb9789"
     else
-      url "https://github.com/Daveyuwang/holdback/releases/download/v1.1.8/holdback-x86_64-apple-darwin.tar.gz"
-      sha256 "bf2eaeebdb9e078b286d0bbb7104937a787be0bbfb8b5836eb660f77d3f5c96c"
+      url "https://github.com/Daveyuwang/holdback/releases/download/v1.1.9/holdback-x86_64-apple-darwin.tar.gz"
+      sha256 "db871a2d775f661ff97f7f1b5845a4270c9ac62e41d069537f544844680f3d3f"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/Daveyuwang/holdback/releases/download/v1.1.8/holdback-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "96eea6655907ae48d43045143e0947166b5e5ae6dd52c0c61dac9259152aa069"
+      url "https://github.com/Daveyuwang/holdback/releases/download/v1.1.9/holdback-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "066389b508af5f1631749592f56b8f33a49377c30954af017840d5d637eeaaa4"
     else
-      url "https://github.com/Daveyuwang/holdback/releases/download/v1.1.8/holdback-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "a9bbf18448b280f9ca28d0f260e9e1d255f4d93341048819486cabf48089175d"
+      url "https://github.com/Daveyuwang/holdback/releases/download/v1.1.9/holdback-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "8fc4e7d679893544c4d032ae86bdcde6ede6be95d5fa5f48fa1f3665e4a15d77"
     end
   end
 
@@ -38,6 +38,9 @@ class Holdback < Formula
       Keep private data on this computer:
         holdback init
         holdback doctor
+
+      After an upgrade, restart the proxy in the background:
+        holdback service install
     EOS
   end
 
